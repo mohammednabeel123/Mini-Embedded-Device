@@ -1,0 +1,83 @@
+Command: ninja flash
+[1/10] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D "D:\Engineering\System Projects\Embedded Device\build\bootloader\esp-idf\esptool_py" && C:\Espressif\tools\python\v5.5.3\venv\Scripts\python.exe "D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/partition_table/check_sizes.py" --offset 0x8000 bootloader 0x1000 "D:/Engineering/System Projects/Embedded Device/build/bootloader/bootloader.bin""
+Bootloader binary size 0x6630 bytes. 0x9d0 bytes (9%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Building C object esp-idf/Ui/CMakeFiles/__idf_Ui.dir/ui.c.obj
+FAILED: esp-idf/Ui/CMakeFiles/__idf_Ui.dir/ui.c.obj 
+ccache C:\Espressif\tools\tools\xtensa-esp-elf\esp-14.2.0_20251107\xtensa-esp-elf\bin\xtensa-esp32-elf-gcc.exe -DESP_PLATFORM -DIDF_VER=\"HEAD-HASH-NOTFOUND\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I"D:/Engineering/System Projects/Embedded Device/build/config" -I"D:/Engineering/System Projects/Embedded Device/components/Ui" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/newlib/platform_include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/freertos/config/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/freertos/config/include/freertos" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/freertos/config/xtensa/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/freertos/FreeRTOS-Kernel/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/freertos/esp_additions/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/include/soc" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/include/soc/esp32" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/dma/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/ldo/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/debug_probe/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/mspi_timing_tuning/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/power_supply/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/port/esp32/." -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_hw_support/port/esp32/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/heap/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/heap/tlsf" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/log/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/soc/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/soc/esp32" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/soc/esp32/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/soc/esp32/register" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/hal/platform_port/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/hal/esp32/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/hal/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_rom/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_rom/esp32/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_rom/esp32/include/esp32" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_rom/esp32" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_common/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_system/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_system/port/soc" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/esp_system/port/include/private" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/xtensa/esp32/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/xtensa/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/xtensa/deprecated_include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/lwip/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/lwip/include/apps" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/lwip/include/apps/sntp" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/lwip/lwip/src/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/lwip/port/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/lwip/port/freertos/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/lwip/port/esp32xx/include" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/lwip/port/esp32xx/include/arch" -I"D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/lwip/port/esp32xx/include/sys" -I"D:/Engineering/System Projects/Embedded Device/components/tft" -mlongcalls -Wno-frame-address  -fno-builtin-memcpy -fno-builtin-memset -fno-builtin-bzero -fno-builtin-stpcpy -fno-builtin-strncpy -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -Og -fno-shrink-wrap "-fmacro-prefix-map=D:/Engineering/System Projects/Embedded Device=." "-fmacro-prefix-map=D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf=/IDF" -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu17 -Wno-old-style-declaration -MD -MT esp-idf/Ui/CMakeFiles/__idf_Ui.dir/ui.c.obj -MF esp-idf\Ui\CMakeFiles\__idf_Ui.dir\ui.c.obj.d -o esp-idf/Ui/CMakeFiles/__idf_Ui.dir/ui.c.obj -c "D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c"
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c: In function 'buttons_init':
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:9:5: error: unknown type name 'gpio_config_t'
+    9 |     gpio_config_t config = {
+      |     ^~~~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:10:9: error: field name not in record or union initializer
+   10 |         .pin_bit_mask = (1ULL << GPIO_BUTTON),
+      |         ^
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:10:9: note: (near initialization for 'config')
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:5:21: error: 'GPIO_NUM_13' undeclared (first use in this function)
+    5 | #define GPIO_BUTTON GPIO_NUM_13
+      |                     ^~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:10:34: note: in expansion of macro 'GPIO_BUTTON'
+   10 |         .pin_bit_mask = (1ULL << GPIO_BUTTON),
+      |                                  ^~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:5:21: note: each undeclared identifier is reported only once for each function it appears in
+    5 | #define GPIO_BUTTON GPIO_NUM_13
+      |                     ^~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:10:34: note: in expansion of macro 'GPIO_BUTTON'
+   10 |         .pin_bit_mask = (1ULL << GPIO_BUTTON),
+      |                                  ^~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:11:9: error: field name not in record or union initializer
+   11 |         .mode = GPIO_MODE_INPUT,
+      |         ^
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:11:9: note: (near initialization for 'config')
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:11:17: error: 'GPIO_MODE_INPUT' undeclared (first use in this function)
+   11 |         .mode = GPIO_MODE_INPUT,
+      |                 ^~~~~~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:11:17: warning: excess elements in scalar initializer
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:11:17: note: (near initialization for 'config')
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:12:9: error: field name not in record or union initializer
+   12 |         .pull_up_en = GPIO_PULLUP_ENABLE,
+      |         ^
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:12:9: note: (near initialization for 'config')
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:12:23: error: 'GPIO_PULLUP_ENABLE' undeclared (first use in this function)
+   12 |         .pull_up_en = GPIO_PULLUP_ENABLE,
+      |                       ^~~~~~~~~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:12:23: warning: excess elements in scalar initializer
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:12:23: note: (near initialization for 'config')
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:13:9: error: field name not in record or union initializer
+   13 |         .pull_down_en = GPIO_PULLDOWN_DISABLE,
+      |         ^
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:13:9: note: (near initialization for 'config')
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:13:25: error: 'GPIO_PULLDOWN_DISABLE' undeclared (first use in this function)
+   13 |         .pull_down_en = GPIO_PULLDOWN_DISABLE,
+      |                         ^~~~~~~~~~~~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:13:25: warning: excess elements in scalar initializer
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:13:25: note: (near initialization for 'config')
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:14:9: error: field name not in record or union initializer
+   14 |         .intr_type = GPIO_INTR_DISABLE
+      |         ^
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:14:9: note: (near initialization for 'config')
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:14:22: error: 'GPIO_INTR_DISABLE' undeclared (first use in this function)
+   14 |         .intr_type = GPIO_INTR_DISABLE
+      |                      ^~~~~~~~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:14:22: warning: excess elements in scalar initializer
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:14:22: note: (near initialization for 'config')
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:17:5: error: implicit declaration of function 'gpio_config' [-Wimplicit-function-declaration]
+   17 |     gpio_config(&config);
+      |     ^~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c: In function 'button_pressed':
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:22:12: error: implicit declaration of function 'gpio_get_level' [-Wimplicit-function-declaration]
+   22 |     return gpio_get_level(GPIO_BUTTON) == 0;
+      |            ^~~~~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:5:21: error: 'GPIO_NUM_13' undeclared (first use in this function)
+    5 | #define GPIO_BUTTON GPIO_NUM_13
+      |                     ^~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:22:27: note: in expansion of macro 'GPIO_BUTTON'
+   22 |     return gpio_get_level(GPIO_BUTTON) == 0;
+      |                           ^~~~~~~~~~~
+D:/Engineering/System Projects/Embedded Device/components/Ui/ui.c:23:1: error: control reaches end of non-void function [-Werror=return-type]
+   23 | }
+      | ^
+cc1.exe: some warnings being treated as errors
+[4/10] Completed 'bootloader'
+ninja: build stopped: subcommand failed.

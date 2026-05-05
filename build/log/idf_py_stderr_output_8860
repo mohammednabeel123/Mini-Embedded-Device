@@ -1,0 +1,16 @@
+Command: ninja all
+fatal: detected dubious ownership in repository at 'D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf'
+'D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf' is on a file system that does not record ownership
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory 'D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf'
+fatal: detected dubious ownership in repository at 'D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf'
+'D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf' is on a file system that does not record ownership
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory 'D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf'
+fatal: detected dubious ownership in repository at 'D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/openthread/openthread'
+'D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/openthread/openthread/.git' is on a file system that does not record ownership
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory 'D:/Engineering/System Projects/Espressif/v5.5.3/esp-idf/components/openthread/openthread'

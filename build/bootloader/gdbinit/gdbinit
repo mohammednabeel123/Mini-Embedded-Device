@@ -1,0 +1,2 @@
+source D:/Engineering/System Projects/Embedded Device/build/bootloader/gdbinit/symbols
+source D:/Engineering/System Projects/Embedded Device/build/bootloader/gdbinit/connect
